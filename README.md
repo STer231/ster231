@@ -1,16 +1,20 @@
-## Hi there 👋
+## Всем привет!👋 Меня зовут Сергей, и я - разработчик
 
-<!--
-**STer231/ster231** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Обо мне
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages and Tools
+![Kotlin](https://img.shields.io/badge/Kotlin-222831?style=badge&logo=kotlin)
+![Android SDK](https://img.shields.io/badge/Android_SDK-71C9CE?style=badge&logo)
+![Jetpack Navigation
+Component](https://img.shields.io/badge/Jetpack_Navigation_Component-71C9CE?style=badge&logo)
+![ViewModel](https://img.shields.io/badge/ViewModel-71C9CE?style=badge&logo)
+![LiveData](https://img.shields.io/badge/LiveData-71C9CE?style=badge&logo)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-222831?style=badge&logo)
+![MVVM](https://img.shields.io/badge/MVVM-222831?style=badge&logo)
+![Koin](https://img.shields.io/badge/Koin-222831?style=badge&logo)
+![Retrofit2](https://img.shields.io/badge/Retrofit2-EAFFD0?style=badge&logo)
+![Coroutines](https://img.shields.io/badge/Coroutines-EAFFD0?style=badge&logo)
+![Room](https://img.shields.io/badge/Room-222831?71C9CE=badge&logo)
+![SharedPreferences](https://img.shields.io/badge/SharedPreferences-222831?style=badge&logo)
+![Git](https://img.shields.io/badge/Git-71C9CE?style=badge&logo)
